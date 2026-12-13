@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T03:17:02.630Z",
+  "entries": [
+    {
+      "id": "short",
+      "videoId": "0YPo6p4VG-g",
+      "title": "What to say: leaving work for the day",
+      "channel": "BBC Learning English",
+      "sourceUrl": "https://www.youtube.com/shorts/0YPo6p4VG-g",
+      "sourceDurationSeconds": 22,
+      "width": 1080,
+      "height": 1920,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 22,
+      "publishedAt": "2026-12-08T11:55:54.249Z",
+      "verifiedAt": "2026-12-08T11:55:54.249Z",
+      "practicePhrase": "I'm done for the day!",
+      "radar": null,
+      "locales": {
+        "en": {
+          "label": "Leaving work",
+          "focus": "Listen to the different ways to say goodbye, then repeat a phrase."
+        },
+        "zh": {
+          "label": "下班告别",
+          "focus": "听听不同的告别方式，再试着重复一句。",
+          "translation": "我今天的工作做完了。"
+        },
+        "zh-TW": {
+          "label": "下班時怎麼告別",
+          "focus": "聽聽不同的道別方式，再試著重複一句。",
+          "translation": "我今天的工作做完了。"
+        },
+        "ko": {
+          "label": "퇴근할 때",
+          "focus": "다양한 작별 인사를 듣고 한 표현을 따라 말해 보세요.",
+          "translation": "오늘 일은 다 끝냈어요."
+        },
+        "ja": {
+          "label": "仕事を終えるとき",
+          "focus": "いろいろな別れのあいさつを聞いて、ひとつまねして言ってみましょう。",
+          "translation": "今日の仕事は終わりました。"
+        },
+        "es": {
+          "label": "Al salir del trabajo",
+          "focus": "Escucha distintas formas de despedirse y repite una frase.",
+          "translation": "Ya he terminado de trabajar por hoy."
+        },
+        "it": {
+          "label": "Quando esci dal lavoro",
+          "focus": "Ascolta i diversi modi per salutare, poi ripeti una frase.",
+          "translation": "Per oggi ho finito di lavorare."
+        },
+        "fr": {
+          "label": "En quittant le travail",
+          "focus": "Écoutez différentes façons de dire au revoir, puis répétez une expression.",
+          "translation": "J’ai terminé mon travail pour aujourd’hui."
+        },
+        "ar-SA": {
+          "label": "عند مغادرة العمل",
+          "focus": "استمع إلى طرق مختلفة لقول وداعًا، ثم ردّد إحدى العبارات.",
+          "translation": "انتهيت من عملي لهذا اليوم."
+        }
+      }
+    },
+    {
+      "id": "late",
+      "videoId": "0Mei6O6ytDM",
+      "title": "What to say when you are running late",
+      "channel": "BBC Learning English",
+      "sourceUrl": "https://www.youtube.com/shorts/0Mei6O6ytDM",
+      "sourceDurationSeconds": 55,
+      "width": 1080,
+      "height": 1920,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 55,
+      "publishedAt": "2026-12-08T11:55:54.249Z",
+      "verifiedAt": "2026-12-08T11:55:54.249Z",
+      "practicePhrase": null,
+      "radar": null,
+      "locales": {
+        "en": {
+          "label": "Running late",
+          "focus": "Watch how the speaker explains being late. Repeat the phrases in the original video."
+        },
+        "zh": {
+          "label": "迟到了怎么说",
+          "focus": "看看说话者如何解释迟到，再跟着原视频里的短句练习。"
+        },
+        "zh-TW": {
+          "label": "遲到了怎麼說",
+          "focus": "看看說話者如何解釋遲到，再跟著原影片裡的句子練習。"
+        },
+        "ko": {
+          "label": "늦었을 때",
+          "focus": "늦은 이유를 어떻게 설명하는지 보고, 원본 영상의 표현을 따라 말해 보세요."
+        },
+        "ja": {
+          "label": "遅れるとき",
+          "focus": "遅れた理由をどう説明しているか見て、元動画の表現をまねしてみましょう。"
+        },
+        "es": {
+          "label": "Cuando llegas tarde",
+          "focus": "Observa cómo explica que llega tarde. Repite las frases del vídeo original."
+        },
+        "it": {
+          "label": "Quando sei in ritardo",
+          "focus": "Guarda come spiega il ritardo. Ripeti le espressioni del video originale."
+        },
+        "fr": {
+          "label": "Quand on est en retard",
+          "focus": "Regardez comment elle explique son retard. Répétez les expressions de la vidéo originale."
+        },
+        "ar-SA": {
+          "label": "عندما تتأخر",
+          "focus": "شاهد كيف تشرح المتحدثة سبب تأخرها، ثم ردّد العبارات الواردة في الفيديو الأصلي."
+        }
+      }
+    },
+    {
+      "id": "yt-3eXGLHGPshQ",
+      "videoId": "3eXGLHGPshQ",
+      "title": "Speak English Naturally With Me | Shadowing Practice For Fluency | Muniba Mazari",
+      "channel": "English Listen Up",
+      "sourceUrl": "https://www.youtube.com/watch?v=3eXGLHGPshQ",
+      "sourceDurationSeconds": 2095,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-13.html#video-58",
+        "day": "2026-12-13",
+        "topicId": "video-58",
+        "views": 42000
+      },
+      "locales": {
+        "en": {
+          "label": "Speak naturally with Muniba Mazari",
+          "focus": "Listen for stressed words and pauses, then repeat one short sentence with the same rhythm."
+        },
+        "zh": {
+          "label": "跟着 Muniba Mazari 练自然表达",
+          "focus": "留意重读词和停顿，再用相近的节奏复述一个短句。"
+        },
+        "zh-TW": {
+          "label": "跟著 Muniba Mazari 練自然表達",
+          "focus": "留意重讀詞和停頓，再用相近的節奏複述一個短句。"
+        },
+        "ko": {
+          "label": "Muniba Mazari와 자연스럽게 말하기",
+          "focus": "강세와 쉼에 집중해 듣고, 짧은 문장 하나를 비슷한 리듬으로 따라 말해 보세요."
+        },
+        "ja": {
+          "label": "Muniba Mazariと自然な英語を練習",
+          "focus": "強調される単語と間に注目し、短い一文を同じようなリズムで繰り返してみましょう。"
+        },
+        "es": {
+          "label": "Habla con naturalidad con Muniba Mazari",
+          "focus": "Escucha las palabras acentuadas y las pausas; después repite una frase corta con un ritmo parecido."
+        },
+        "it": {
+          "label": "Parla in modo naturale con Muniba Mazari",
+          "focus": "Ascolta le parole accentate e le pause, poi ripeti una frase breve con un ritmo simile."
+        },
+        "fr": {
+          "label": "Parler naturellement avec Muniba Mazari",
+          "focus": "Repérez les mots accentués et les pauses, puis répétez une courte phrase avec un rythme similaire."
+        },
+        "ar-SA": {
+          "label": "تحدث بطلاقة مع Muniba Mazari",
+          "focus": "انتبه إلى الكلمات المشددة والوقفات، ثم كرر جملة قصيرة بإيقاع مشابه."
+        }
+      }
+    },
+    {
+      "id": "yt-dBy8Ty8BgRM",
+      "videoId": "dBy8Ty8BgRM",
+      "title": "Shadowing Practice challenge | day 1 | English fluency",
+      "channel": "RAM Leo",
+      "sourceUrl": "https://www.youtube.com/watch?v=dBy8Ty8BgRM",
+      "sourceDurationSeconds": 518,
+      "width": 640,
+      "height": 360,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-13.html#video-58",
+        "day": "2026-12-13",
+        "topicId": "video-58",
+        "views": 22000
+      },
+      "locales": {
+        "en": {
+          "label": "Shadowing challenge · Day 1",
+          "focus": "Choose one short sentence, listen once, then pause and repeat it before trying to speak along."
+        },
+        "zh": {
+          "label": "影子跟读挑战 · 第一天",
+          "focus": "选一个短句，先听一遍，再暂停复述，最后试着跟上原声。"
+        },
+        "zh-TW": {
+          "label": "影子跟讀挑戰 · 第一天",
+          "focus": "選一個短句，先聽一遍，再暫停複述，最後試著跟上原聲。"
+        },
+        "ko": {
+          "label": "섀도잉 챌린지 · 1일 차",
+          "focus": "짧은 문장 하나를 골라 한 번 듣고, 멈춰서 따라 말한 뒤 원음에 맞춰 말해 보세요."
+        },
+        "ja": {
+          "label": "シャドーイングチャレンジ・1日目",
+          "focus": "短い一文を選んで聞き、一度止めて繰り返してから、音声に合わせて話してみましょう。"
+        },
+        "es": {
+          "label": "Reto de shadowing · Día 1",
+          "focus": "Elige una frase corta, escúchala y pausa para repetirla antes de intentar hablar a la vez."
+        },
+        "it": {
+          "label": "Sfida di shadowing · Giorno 1",
+          "focus": "Scegli una frase breve, ascoltala e metti in pausa per ripeterla prima di provare a parlare insieme alla voce."
+        },
+        "fr": {
+          "label": "Défi de shadowing · Jour 1",
+          "focus": "Choisissez une courte phrase, écoutez-la puis faites une pause pour la répéter avant de parler avec la voix."
+        },
+        "ar-SA": {
+          "label": "تحدي الترديد · اليوم الأول",
+          "focus": "اختر جملة قصيرة واستمع إليها، ثم أوقف الفيديو وكررها قبل محاولة مجاراة الصوت."
+        }
+      }
+    },
+    {
+      "id": "yt-h74Qavf3JBM",
+      "videoId": "h74Qavf3JBM",
+      "title": "Improve Your Listening Skills with English Speaking Shadowing Practice | Repeat After Me",
+      "channel": "English Fluency Teacher",
+      "sourceUrl": "https://www.youtube.com/watch?v=h74Qavf3JBM",
+      "sourceDurationSeconds": 1969,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-13.html#video-58",
+        "day": "2026-12-13",
+        "topicId": "video-58",
+        "views": 21000
+      },
+      "locales": {
+        "en": {
+          "label": "Listen, repeat and shadow",
+          "focus": "Listen to one short line without speaking, then replay it and copy the sounds you hear."
+        },
+        "zh": {
+          "label": "听力与开口跟读",
+          "focus": "先安静听一个短句，再重播，模仿你实际听到的发音。"
+        },
+        "zh-TW": {
+          "label": "聽力與開口跟讀",
+          "focus": "先專心聽一個短句，再重播，模仿你實際聽到的發音。"
+        },
+        "ko": {
+          "label": "듣고 따라 말하는 섀도잉",
+          "focus": "짧은 문장 하나를 먼저 듣기만 한 뒤, 다시 재생하며 들리는 소리를 따라 해 보세요."
+        },
+        "ja": {
+          "label": "聞いて繰り返すシャドーイング",
+          "focus": "まず短い一文を聞くことに集中し、もう一度再生して聞こえた音をまねしてみましょう。"
+        },
+        "es": {
+          "label": "Escucha, repite y haz shadowing",
+          "focus": "Primero escucha una frase corta sin hablar; después repítela e imita los sonidos que oyes."
+        },
+        "it": {
+          "label": "Ascolta, ripeti e fai shadowing",
+          "focus": "Prima ascolta una frase breve senza parlare, poi riascoltala e imita i suoni che senti."
+        },
+        "fr": {
+          "label": "Écouter, répéter et faire du shadowing",
+          "focus": "Écoutez d’abord une courte phrase sans parler, puis réécoutez-la en imitant les sons entendus."
+        },
+        "ar-SA": {
+          "label": "استمع وكرر وتدرّب على الترديد",
+          "focus": "استمع أولًا إلى جملة قصيرة دون التحدث، ثم أعد تشغيلها وحاول تقليد الأصوات التي تسمعها."
+        }
+      }
+    },
+    {
+      "id": "yt-4hzogPEFn_I",
+      "videoId": "4hzogPEFn_I",
+      "title": "Sound British with Shadowing | 30 Advanced Phrases",
+      "channel": "English with Lewis",
+      "sourceUrl": "https://www.youtube.com/watch?v=4hzogPEFn_I",
+      "sourceDurationSeconds": 1649,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-13.html#video-58",
+        "day": "2026-12-13",
+        "topicId": "video-58",
+        "views": 20000
+      },
+      "locales": {
+        "en": {
+          "label": "British English phrases",
+          "focus": "Choose one phrase and copy its word stress and linking sounds before repeating it at the original pace."
+        },
+        "zh": {
+          "label": "英式英语短语跟读",
+          "focus": "选一个短语，先模仿重音和连读，再按原速跟读。"
+        },
+        "zh-TW": {
+          "label": "英式英語片語跟讀",
+          "focus": "選一個片語，先模仿重音和連音，再按原速跟讀。"
+        },
+        "ko": {
+          "label": "영국 영어 표현 섀도잉",
+          "focus": "표현 하나를 골라 강세와 이어지는 소리를 따라 한 뒤, 원래 속도로 말해 보세요."
+        },
+        "ja": {
+          "label": "イギリス英語のフレーズ",
+          "focus": "フレーズを一つ選び、強弱と音のつながりをまねしてから、元の速さで繰り返してみましょう。"
+        },
+        "es": {
+          "label": "Frases de inglés británico",
+          "focus": "Elige una expresión e imita el acento y la unión entre sonidos antes de repetirla al ritmo original."
+        },
+        "it": {
+          "label": "Espressioni di inglese britannico",
+          "focus": "Scegli un’espressione e imita gli accenti e i suoni collegati, poi ripetila alla velocità originale."
+        },
+        "fr": {
+          "label": "Expressions en anglais britannique",
+          "focus": "Choisissez une expression et imitez ses accents et ses liaisons avant de la répéter au rythme original."
+        },
+        "ar-SA": {
+          "label": "عبارات بالإنجليزية البريطانية",
+          "focus": "اختر عبارة وقلد مواضع النبر ووصل الأصوات، ثم حاول تكرارها بالسرعة الأصلية."
+        }
+      }
+    },
+    {
+      "id": "yt-RZ0s5-CrOfo",
+      "videoId": "RZ0s5-CrOfo",
+      "title": "British Accent Shadowing Benjamin Bunny by Beatrix Potter English Listening B1–B2",
+      "channel": "Ashley Howard",
+      "sourceUrl": "https://www.youtube.com/watch?v=RZ0s5-CrOfo",
+      "sourceDurationSeconds": 2033,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-12.html#video-58",
+        "day": "2026-12-12",
+        "topicId": "video-58",
+        "views": 22000
+      },
+      "locales": {
+        "en": {
+          "label": "Benjamin Bunny · Story shadowing",
+          "focus": "Practise one short sentence from the story, paying attention to pauses and the rise and fall of the voice."
+        },
+        "zh": {
+          "label": "《本杰明兔》故事跟读",
+          "focus": "选故事里的一个短句，跟着练停顿和语调起伏。"
+        },
+        "zh-TW": {
+          "label": "《班傑明兔》故事跟讀",
+          "focus": "選故事裡的一個短句，跟著練停頓和語調起伏。"
+        },
+        "ko": {
+          "label": "벤저민 버니 이야기 섀도잉",
+          "focus": "이야기 속 짧은 문장 하나를 골라, 쉬는 곳과 목소리의 높낮이를 따라 해 보세요."
+        },
+        "ja": {
+          "label": "ベンジャミン・バニーの物語で練習",
+          "focus": "物語から短い一文を選び、間の取り方と声の上がり下がりをまねしてみましょう。"
+        },
+        "es": {
+          "label": "Benjamin Bunny · Shadowing con un cuento",
+          "focus": "Practica una frase corta del cuento y fíjate en las pausas y en cómo sube y baja la voz."
+        },
+        "it": {
+          "label": "Benjamin Bunny · Shadowing con una storia",
+          "focus": "Esercitati con una frase breve della storia, prestando attenzione alle pause e alle variazioni della voce."
+        },
+        "fr": {
+          "label": "Benjamin Bunny · Shadowing avec un conte",
+          "focus": "Travaillez une courte phrase du conte en faisant attention aux pauses et aux variations de la voix."
+        },
+        "ar-SA": {
+          "label": "الترديد مع قصة Benjamin Bunny",
+          "focus": "تدرّب على جملة قصيرة من القصة، مع الانتباه إلى الوقفات وارتفاع الصوت وانخفاضه."
+        }
+      }
+    },
+    {
+      "id": "yt-BgSctw8YmS0",
+      "videoId": "BgSctw8YmS0",
+      "title": "Learn English Through Shadowing Conversation | Listening, Vocabulary & English Speaking Practice",
+      "channel": "English Easy Practice",
+      "sourceUrl": "https://www.youtube.com/watch?v=BgSctw8YmS0",
+      "sourceDurationSeconds": 1146,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-11.html#video-58",
+        "day": "2026-12-11",
+        "topicId": "video-58",
+        "views": 142000
+      },
+      "locales": {
+        "en": {
+          "label": "Conversation shadowing",
+          "focus": "Choose one short turn in the conversation, then pause and repeat it with the same intonation."
+        },
+        "zh": {
+          "label": "英语对话跟读",
+          "focus": "选对话中的一句话，暂停后模仿它的语调再说一遍。"
+        },
+        "zh-TW": {
+          "label": "英語對話跟讀",
+          "focus": "選對話中的一句話，暫停後模仿它的語調再說一遍。"
+        },
+        "ko": {
+          "label": "영어 대화 섀도잉",
+          "focus": "대화에서 짧은 발화 하나를 골라, 멈춘 뒤 같은 억양으로 따라 말해 보세요."
+        },
+        "ja": {
+          "label": "英会話でシャドーイング",
+          "focus": "会話から短い発言を一つ選び、一度止めてから同じようなイントネーションで繰り返してみましょう。"
+        },
+        "es": {
+          "label": "Shadowing con conversaciones",
+          "focus": "Elige una intervención corta de la conversación, pausa el vídeo y repítela con una entonación parecida."
+        },
+        "it": {
+          "label": "Shadowing con una conversazione",
+          "focus": "Scegli una battuta breve della conversazione, metti in pausa e ripetila con un’intonazione simile."
+        },
+        "fr": {
+          "label": "Shadowing en conversation",
+          "focus": "Choisissez une courte réplique, faites une pause et répétez-la avec une intonation similaire."
+        },
+        "ar-SA": {
+          "label": "الترديد مع محادثة بالإنجليزية",
+          "focus": "اختر جملة قصيرة من المحادثة، ثم أوقف الفيديو وكررها بتنغيم مشابه."
+        }
+      }
+    },
+    {
+      "id": "yt-4aouPIYTOWA",
+      "videoId": "4aouPIYTOWA",
+      "title": "Shadowing English | INSIDE OUT: How to Express Your Emotions in English (lesson #92)",
+      "channel": "Shadowing for dummies !",
+      "sourceUrl": "https://www.youtube.com/watch?v=4aouPIYTOWA",
+      "sourceDurationSeconds": 679,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-11.html#video-58",
+        "day": "2026-12-11",
+        "topicId": "video-58",
+        "views": 24000
+      },
+      "locales": {
+        "en": {
+          "label": "Inside Out · Expressing emotions",
+          "focus": "Choose one line about an emotion and try copying its tone as well as its pronunciation."
+        },
+        "zh": {
+          "label": "《头脑特工队》· 表达情绪",
+          "focus": "选一句表达情绪的话，除了发音，也试着模仿说话的语气。"
+        },
+        "zh-TW": {
+          "label": "《腦筋急轉彎》· 表達情緒",
+          "focus": "選一句表達情緒的話，除了發音，也試著模仿說話的語氣。"
+        },
+        "ko": {
+          "label": "인사이드 아웃 · 감정 표현하기",
+          "focus": "감정을 표현하는 문장 하나를 골라, 발음뿐 아니라 말투도 따라 해 보세요."
+        },
+        "ja": {
+          "label": "インサイド・ヘッドで感情を表す",
+          "focus": "気持ちを表す一文を選び、発音だけでなく声の調子もまねしてみましょう。"
+        },
+        "es": {
+          "label": "Inside Out · Expresar emociones",
+          "focus": "Elige una frase que exprese una emoción e intenta imitar tanto el tono como la pronunciación."
+        },
+        "it": {
+          "label": "Inside Out · Esprimere le emozioni",
+          "focus": "Scegli una frase che esprima un’emozione e prova a imitarne sia il tono sia la pronuncia."
+        },
+        "fr": {
+          "label": "Vice-versa · Exprimer ses émotions",
+          "focus": "Choisissez une phrase qui exprime une émotion et essayez d’en imiter le ton et la prononciation."
+        },
+        "ar-SA": {
+          "label": "Inside Out · التعبير عن المشاعر",
+          "focus": "اختر جملة تعبّر عن شعور، وحاول تقليد نبرة الصوت إلى جانب النطق."
+        }
+      }
+    },
+    {
+      "id": "yt-qVchn9saWog",
+      "videoId": "qVchn9saWog",
+      "title": "Let’s Talk About December in English | Goals, Plans & New Year | English Shadowing Practice",
+      "channel": "Chill English Channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=qVchn9saWog",
+      "sourceDurationSeconds": 1553,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-09.html#video-58",
+        "day": "2026-12-09",
+        "topicId": "video-58",
+        "views": 169000
+      },
+      "locales": {
+        "en": {
+          "label": "December, goals and plans",
+          "focus": "Choose one short sentence about goals or plans, then listen again and copy its rhythm."
+        },
+        "zh": {
+          "label": "聊十二月、目标与计划",
+          "focus": "选一句谈目标或计划的短句，再听一遍，模仿它的节奏。"
+        },
+        "zh-TW": {
+          "label": "聊十二月、目標與計畫",
+          "focus": "選一句談目標或計畫的短句，再聽一遍，模仿它的節奏。"
+        },
+        "ko": {
+          "label": "12월과 목표, 계획 이야기",
+          "focus": "목표나 계획에 관한 짧은 문장 하나를 골라, 다시 듣고 그 리듬을 따라 말해 보세요."
+        },
+        "ja": {
+          "label": "12月・目標・計画について話す",
+          "focus": "目標や計画についての短い一文を選び、もう一度聞いてリズムをまねしてみましょう。"
+        },
+        "es": {
+          "label": "Diciembre, metas y planes",
+          "focus": "Elige una frase corta sobre metas o planes, escúchala otra vez e imita su ritmo."
+        },
+        "it": {
+          "label": "Dicembre, obiettivi e progetti",
+          "focus": "Scegli una frase breve su obiettivi o progetti, riascoltala e imitane il ritmo."
+        },
+        "fr": {
+          "label": "Décembre, objectifs et projets",
+          "focus": "Choisissez une courte phrase sur des objectifs ou des projets, réécoutez-la et imitez son rythme."
+        },
+        "ar-SA": {
+          "label": "ديسمبر والأهداف والخطط",
+          "focus": "اختر جملة قصيرة عن الأهداف أو الخطط، ثم استمع إليها مجددًا وقلد إيقاعها."
+        }
+      }
+    },
+    {
+      "id": "yt-lVzPQcOPw1w",
+      "videoId": "lVzPQcOPw1w",
+      "title": "How to Think in English: Fast Small Talk",
+      "channel": "High Level Listening Advanced English Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=lVzPQcOPw1w",
+      "sourceDurationSeconds": 1212,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-08.html#video-58",
+        "day": "2026-12-08",
+        "topicId": "video-58",
+        "views": 32000
+      },
+      "locales": {
+        "en": {
+          "label": "Think in English · Small talk",
+          "focus": "Practise one short response, keeping the words connected before trying the original pace."
+        },
+        "zh": {
+          "label": "用英语思考 · 日常闲聊",
+          "focus": "练一句简短回应，先把词连贯说出来，再试着跟上原速。"
+        },
+        "zh-TW": {
+          "label": "用英語思考 · 日常閒聊",
+          "focus": "練一句簡短回應，先把詞連貫說出來，再試著跟上原速。"
+        },
+        "ko": {
+          "label": "영어로 생각하며 가볍게 대화하기",
+          "focus": "짧은 대답 하나를 골라 단어를 자연스럽게 연결하고, 익숙해지면 원래 속도로 말해 보세요."
+        },
+        "ja": {
+          "label": "英語で考える・日常の雑談",
+          "focus": "短い返答を一つ練習し、単語をなめらかにつなげてから、元の速さに挑戦してみましょう。"
+        },
+        "es": {
+          "label": "Piensa en inglés · Conversación informal",
+          "focus": "Practica una respuesta corta, enlazando las palabras antes de intentar el ritmo original."
+        },
+        "it": {
+          "label": "Pensa in inglese · Conversazioni informali",
+          "focus": "Esercitati con una risposta breve, collegando bene le parole prima di provare la velocità originale."
+        },
+        "fr": {
+          "label": "Penser en anglais · Conversations du quotidien",
+          "focus": "Travaillez une courte réponse en liant les mots avant d’essayer de suivre le rythme original."
+        },
+        "ar-SA": {
+          "label": "فكر بالإنجليزية · أحاديث يومية",
+          "focus": "تدرّب على رد قصير مع وصل الكلمات، ثم حاول مجاراة السرعة الأصلية."
+        }
+      }
+    },
+    {
+      "id": "yt-HeD9-jZc9y8",
+      "videoId": "HeD9-jZc9y8",
+      "title": "Day 1 – 10 Sentence Patterns for Everyday Conversations. (Shadowing +Speaking) 7 Day Challenge!!",
+      "channel": "ENGLISH WITH SHANTHA",
+      "sourceUrl": "https://www.youtube.com/watch?v=HeD9-jZc9y8",
+      "sourceDurationSeconds": 1008,
+      "width": 640,
+      "height": 360,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-08.html#video-58",
+        "day": "2026-12-08",
+        "topicId": "video-58",
+        "views": 29000
+      },
+      "locales": {
+        "en": {
+          "label": "Everyday sentence patterns · Day 1",
+          "focus": "Choose one sentence pattern, listen for its rhythm and repeat the complete sentence aloud."
+        },
+        "zh": {
+          "label": "日常会话句型 · 第一天",
+          "focus": "选一个句型，留意它的节奏，再把完整句子大声跟读一遍。"
+        },
+        "zh-TW": {
+          "label": "日常會話句型 · 第一天",
+          "focus": "選一個句型，留意它的節奏，再把完整句子大聲跟讀一遍。"
+        },
+        "ko": {
+          "label": "일상 대화 문장 패턴 · 1일 차",
+          "focus": "문장 패턴 하나를 골라 리듬을 듣고, 문장 전체를 소리 내어 따라 말해 보세요."
+        },
+        "ja": {
+          "label": "日常会話の文型・1日目",
+          "focus": "文型を一つ選んでリズムを聞き、文全体を声に出して繰り返してみましょう。"
+        },
+        "es": {
+          "label": "Estructuras para conversar · Día 1",
+          "focus": "Elige una estructura, escucha su ritmo y repite la frase completa en voz alta."
+        },
+        "it": {
+          "label": "Strutture per conversare · Giorno 1",
+          "focus": "Scegli una struttura, ascoltane il ritmo e ripeti la frase completa ad alta voce."
+        },
+        "fr": {
+          "label": "Structures pour converser · Jour 1",
+          "focus": "Choisissez une structure, écoutez son rythme et répétez la phrase complète à voix haute."
+        },
+        "ar-SA": {
+          "label": "أنماط جمل للمحادثات اليومية · اليوم الأول",
+          "focus": "اختر نمطًا لجملة، وانتبه إلى إيقاعه ثم كرر الجملة كاملة بصوت مسموع."
+        }
+      }
+    },
+    {
+      "id": "yt-A6JxAdjzv-s",
+      "videoId": "A6JxAdjzv-s",
+      "title": "SHADOWING + Repeat After Me: English Speaking Practice for Fluency",
+      "channel": "English Coach Chad",
+      "sourceUrl": "https://www.youtube.com/watch?v=A6JxAdjzv-s",
+      "sourceDurationSeconds": 546,
+      "width": 854,
+      "height": 480,
+      "previewStartSeconds": 0,
+      "previewEndSeconds": 60,
+      "publishedAt": "2026-12-13T03:12:07.783Z",
+      "verifiedAt": "2026-12-13T03:12:07.783Z",
+      "practicePhrase": null,
+      "radar": {
+        "pageUrl": "https://ppt.miniai.work/radar/d/2026-12-08.html#video-58",
+        "day": "2026-12-08",
+        "topicId": "video-58",
+        "views": 20000
+      },
+      "locales": {
+        "en": {
+          "label": "Repeat after me · Speaking practice",
+          "focus": "Listen to one short sentence, pause and repeat it, then replay it to compare your rhythm."
+        },
+        "zh": {
+          "label": "跟我读 · 英语口语练习",
+          "focus": "听一个短句，暂停后复述，再重播比较自己的节奏。"
+        },
+        "zh-TW": {
+          "label": "跟我讀 · 英語口說練習",
+          "focus": "聽一個短句，暫停後複述，再重播比較自己的節奏。"
+        },
+        "ko": {
+          "label": "듣고 따라 하는 영어 말하기",
+          "focus": "짧은 문장 하나를 듣고 멈춰서 따라 말한 뒤, 다시 재생하며 자신의 리듬과 비교해 보세요."
+        },
+        "ja": {
+          "label": "聞いてまねする英語スピーキング",
+          "focus": "短い一文を聞いて止め、声に出して繰り返してから、再生し直してリズムを比べてみましょう。"
+        },
+        "es": {
+          "label": "Repite conmigo · Práctica oral",
+          "focus": "Escucha una frase corta, pausa para repetirla y vuelve a reproducirla para comparar tu ritmo."
+        },
+        "it": {
+          "label": "Ripeti con me · Pratica orale",
+          "focus": "Ascolta una frase breve, metti in pausa e ripetila, poi riascoltala per confrontare il ritmo."
+        },
+        "fr": {
+          "label": "Répétez après moi · Pratique orale",
+          "focus": "Écoutez une courte phrase, faites une pause pour la répéter, puis réécoutez-la pour comparer votre rythme."
+        },
+        "ar-SA": {
+          "label": "كرر بعدي · تدريب على التحدث",
+          "focus": "استمع إلى جملة قصيرة، ثم أوقف الفيديو وكررها وأعد تشغيلها لمقارنة إيقاعك بالأصل."
+        }
+      }
+    }
+  ]
+}
